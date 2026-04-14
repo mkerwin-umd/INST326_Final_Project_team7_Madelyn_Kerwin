@@ -1,0 +1,7 @@
+# to stage ALL files
+git add . 
+
+
+git commit -m "testing 326"
+
+git push origin main
